@@ -20,4 +20,4 @@ All new issues start with the `Proposed: In-Scope` tag. This signifies that an i
 
 ### Component labels
 
-Some issues may, if it is clear, receive a 'Component' label. This label can be applied to help guide the editorial team into figuring out if an issue pertains tot the core specification (`Component: Specification`), to client behaviours (`Component: Client Behaviors`) -- typically involving read/write operations --, or object validation (`Component: Validation`). 
+Some issues may, if it is clear, receive a 'Component' label. This label can be applied to help guide the editorial team into figuring out if an issue pertains to the core specification (`Component: Specification`), to client behaviours (`Component: Client Behaviors`) -- typically involving read/write operations --, or object validation (`Component: Validation`). 
